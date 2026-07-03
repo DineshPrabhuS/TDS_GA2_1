@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 import uuid
 import time
 
-EMAIL = "24f2008885@ds.study.iitm.ac.in."
+EMAIL = "24f2008885@ds.study.iitm.ac.in"
 
 ALLOWED_ORIGIN = "https://dash-gfxyni.example.com"
 
